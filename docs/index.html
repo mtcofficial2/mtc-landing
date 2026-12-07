@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Tap the &quot;click here&quot; button and register an account and i will teach you to make 150,000 daily for free">
+  <title>MTC</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230C2340'/%3E%3Cpath d='M8 23V9l8 9 8-9v14' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+  <style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { background: #fff; }
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: #121212;
+  font-family: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body::before {
+  content: "";
+  display: block;
+  height: 3px;
+  background: #0c2340;
+  flex: none;
+}
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: min(100%, 40rem);
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem 3rem;
+}
+.mark {
+  margin: 0;
+  max-width: 100%;
+  color: #0c2340;
+  font-family: "Palatino Linotype", Palatino, "Iowan Old Style", Georgia, serif;
+  font-size: clamp(3.5rem, 16vw, 6.5rem);
+  font-weight: 500;
+  line-height: 0.9;
+  letter-spacing: 0.42em;
+  text-indent: 0.42em;
+  overflow-wrap: anywhere;
+}
+.mark[data-fit="tight"] {
+  font-size: clamp(2rem, 9vw, 3.25rem);
+  letter-spacing: 0.08em;
+  text-indent: 0.08em;
+}
+.rule {
+  display: block;
+  width: 2rem;
+  height: 1px;
+  margin: 1.4rem auto 0;
+  background: #0c2340;
+}
+h1 {
+  margin: 1.35rem 0 0;
+  max-width: min(24rem, 100%);
+  color: #0c2340;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+h1[data-fit="tight"] {
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  text-indent: 0;
+}
+.intro {
+  margin: 1.05rem 0 0;
+  max-width: min(28rem, 100%);
+  color: #121212;
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+  text-indent: 0;
+  overflow-wrap: anywhere;
+}
+.action { width: min(100%, 18.75rem); margin-top: 2rem; }
+.visit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.9rem 1.25rem;
+  border: 0;
+  border-radius: 2px;
+  background: #0c2340;
+  color: #fff;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-indent: 0.16em;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+a.visit, a.visit:visited { color: #fff; }
+a.visit:focus-visible, button.visit:focus-visible {
+  outline: 2px solid #0c2340;
+  outline-offset: 3px;
+}
+a.visit:active { background: #06101c; }
+button.visit:disabled { opacity: 0.45; cursor: default; }
+.disclosure {
+  margin: 2.5rem 0 0;
+  max-width: min(28rem, 100%);
+  color: #4d4d4d;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  letter-spacing: 0;
+  text-indent: 0;
+  overflow-wrap: anywhere;
+}
+footer {
+  border-top: 1px solid #e3e7ec;
+  padding: 1rem 1.5rem calc(1rem + env(safe-area-inset-bottom));
+  text-align: center;
+}
+footer p {
+  margin: 0 auto;
+  max-width: min(32rem, 100%);
+  color: #121212;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  text-indent: 0;
+  overflow-wrap: anywhere;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+::selection { background: #0c2340; color: #fff; }
+@media (max-width: 380px) {
+  .mark[data-fit="wide"] { font-size: 3.25rem; letter-spacing: 0.32em; text-indent: 0.32em; }
+  main { padding-top: 3.25rem; }
+}
+a.visit {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  cursor: pointer;
+  animation: invite 2.8s ease-in-out infinite;
+}
+a.visit::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 42%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+  transform: translateX(-180%);
+  animation: shine 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes invite {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    box-shadow: 0 8px 22px rgba(12, 35, 64, 0.18);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.035);
+    box-shadow: 0 16px 36px rgba(12, 35, 64, 0.34);
+  }
+}
+@keyframes shine {
+  0%, 42% { transform: translateX(-180%); }
+  78%, 100% { transform: translateX(340%); }
+}
+@media (hover: hover) and (pointer: fine) {
+  a.visit:hover {
+    animation-play-state: paused;
+    transform: translateY(-3px) scale(1.04);
+    background: #14345c;
+    box-shadow: 0 16px 36px rgba(12, 35, 64, 0.34);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  a.visit { animation: none; transform: none; box-shadow: none; }
+  a.visit::after { content: none; }
+}
+</style>
+</head>
+<body>
+<main>
+<p class="mark" data-fit="wide">MTC</p>
+<span class="rule" aria-hidden="true"></span>
+<h1 data-fit="wide">WELCOME TO MTC</h1>
+<p class="intro">Tap the &quot;click here&quot; button and register an account and i will teach you to make 150,000 daily for free</p>
+<div class="action"><a class="visit" href="https://mtc.ug/?reference=74568022" rel="sponsored" aria-describedby="disclosure">CLICK HERE</a></div>
+<p class="disclosure" id="disclosure">Disclosure: We may earn a commission when you visit or purchase through our affiliate link, at no additional cost to you.</p>
+
+</main>
+<footer><p>© 2026 MTC. All rights reserved.</p></footer>
+</body>
+</html>
